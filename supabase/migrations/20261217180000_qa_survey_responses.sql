@@ -1,5 +1,5 @@
 -- Human QA survey responses (public page at /qa-survey).
--- NOT APPLIED. Until it is, responses still arrive by email.
+-- Applied to the live database 2026-12-17 on his explicit OK ("yes go live").
 -- Additive only: one new table. No existing table is changed.
 -- RLS on with no policies: service role only, like the rest of the app.
 
